@@ -62,7 +62,7 @@ Getting a sound right before anything else: gating, EQ and keeping its level in 
 |---|---|---|---|---|
 | 31 | **Gate by Machai**<br><sub>Effect</sub> | <img src="colours/gate.svg" width="44" height="16" alt="#ff4d5e and #e8e4da"><br><sub><code>#ff4d5e</code> <code>#e8e4da</code></sub> | Opens on its input, a sidechain or MIDI notes: drag the open and close lines over the last few seconds of sound, with lookahead, hold and a key filter. | [Coming soon](https://machai.samuel-roach.com/plugins/gate) |
 | 32 | **EQ by Machai**<br><sub>Effect</sub> | <img src="colours/eq.svg" width="44" height="16" alt="#5aa9ff and #7cf0b4"><br><sub><code>#5aa9ff</code> <code>#7cf0b4</code></sub> | A six-band EQ you shape by dragging points on the curve, over a live spectrum of what goes in and what comes out. | [Coming soon](https://machai.samuel-roach.com/plugins/eq) |
-| 33 | **Compressor by Machai**<br><sub>Effect</sub> | <img src="colours/compressor.svg" width="44" height="16" alt="#ff8a3d and #6fa8dc"><br><sub><code>#ff8a3d</code> <code>#6fa8dc</code></sub> | A compressor with the same interface as Machai. | Planned |
+| 33 | **Compressor by Machai**<br><sub>Effect</sub> | <img src="colours/compressor.svg" width="44" height="16" alt="#ff8a3d and #6fa8dc"><br><sub><code>#ff8a3d</code> <code>#6fa8dc</code></sub> | A compressor that shows what it takes: the last few seconds of sound with the gain it took, the threshold to drag over them, and the curve with your signal on it. Four characters and a sidechain. | [Coming soon](https://machai.samuel-roach.com/plugins/compressor) |
 | 34 | **Sidechain by Machai**<br><sub>Effect</sub> | <img src="colours/sidechain.svg" width="44" height="16" alt="#ff7a59 and #a98bff"><br><sub><code>#ff7a59</code> <code>#a98bff</code></sub> | Pumping and ducking you draw: set off in time with your song, by MIDI notes or by a sidechain input, with ready-made shapes. | [Coming soon](https://machai.samuel-roach.com/plugins/sidechain) |
 
 ### Colouring
@@ -74,8 +74,8 @@ Giving it character: saturation and the moving, swirling effects.
 | 41 | **Drive by Machai**<br><sub>Effect</sub> | <img src="colours/drive.svg" width="44" height="16" alt="#ff4b3e and #ffa62b"><br><sub><code>#ff4b3e</code> <code>#ffa62b</code></sub> | A drive and saturation effect with the same interface as Machai. | Planned |
 | 42 | **Chorus by Machai**<br><sub>Effect</sub> | <img src="colours/chorus.svg" width="44" height="16" alt="#c39bff and #5ee6e0"><br><sub><code>#c39bff</code> <code>#5ee6e0</code></sub> | Two to six voices you place by dragging them across a stereo field, swept by an LFO free or in time with your song, in Classic, Ensemble and Dimension. | [Coming soon](https://machai.samuel-roach.com/plugins/chorus) |
 | 43 | **Phaser by Machai**<br><sub>Effect</sub> | <img src="colours/phaser.svg" width="44" height="16" alt="#ff6ac1 and #7a8cff"><br><sub><code>#ff6ac1</code> <code>#7a8cff</code></sub> | A phaser that shows its notches moving: 2 to 12 stages, feedback, stereo spread and an LFO free or in time with your song. | [Coming soon](https://machai.samuel-roach.com/plugins/phaser) |
-| 44 | **Flanger by Machai**<br><sub>Effect</sub> | <img src="colours/flanger.svg" width="44" height="16" alt="#8bd450 and #ff9e7a"><br><sub><code>#8bd450</code> <code>#ff9e7a</code></sub> | A flanger with the same interface as Machai. | Planned |
-| 45 | **Trance Gate by Machai**<br><sub>Effect</sub> | <img src="colours/trance-gate.svg" width="44" height="16" alt="#ff2e97 and #3df5ff"><br><sub><code>#ff2e97</code> <code>#3df5ff</code></sub> | A trance gate with the same interface as Machai: chop a sound into stuttering, rhythmic patterns in time with your song. | Planned |
+| 44 | **Flanger by Machai**<br><sub>Effect</sub> | <img src="colours/flanger.svg" width="44" height="16" alt="#8bd450 and #ff9e7a"><br><sub><code>#8bd450</code> <code>#ff9e7a</code></sub> | A flanger that shows its comb moving: feedback through a tone filter, a stereo spread, through zero, and an LFO free or in time with your song. | [Coming soon](https://machai.samuel-roach.com/plugins/flanger) |
+| 45 | **Trance Gate by Machai**<br><sub>Effect</sub> | <img src="colours/trance-gate.svg" width="44" height="16" alt="#ff2e97 and #3df5ff"><br><sub><code>#ff2e97</code> <code>#3df5ff</code></sub> | Chop a sound into stuttering, rhythmic patterns in time with your song: click steps open, drag their level, and repeat any step as a stutter that fades, pans and bends in pitch. | [Coming soon](https://machai.samuel-roach.com/plugins/trance-gate) |
 
 ### Space
 
@@ -92,7 +92,7 @@ The last steps on a mix: loudness, width and final balance.
 
 | № | Plugin | Colours | What it is | |
 |---|---|---|---|---|
-| 61 | **Limiter by Machai**<br><sub>Mastering</sub> | <img src="colours/limiter.svg" width="44" height="16" alt="#ffd60a and #7b2cbf"><br><sub><code>#ffd60a</code> <code>#7b2cbf</code></sub> | A limiter with the same interface as Machai: make a mix loud without it clipping, and see what it takes off. | Planned |
+| 61 | **Limiter by Machai**<br><sub>Mastering</sub> | <img src="colours/limiter.svg" width="44" height="16" alt="#ffd60a and #a77bdc"><br><sub><code>#ffd60a</code> <code>#a77bdc</code></sub> | A limiter that makes a mix loud without it clipping and shows what it takes off, with true peak, lookahead and loudness in LUFS for streaming. | [Coming soon](https://machai.samuel-roach.com/plugins/limiter) |
 
 ### Analysis
 
@@ -118,15 +118,23 @@ Tools that do one plain job, like setting a level, anywhere on a channel.
 <td width="50%"><a href="https://machai.samuel-roach.com/plugins/eq"><img src="images/eq.png" alt="EQ by Machai"></a><br><b>EQ by Machai</b> · 32</td>
 </tr>
 <tr>
+<td width="50%"><a href="https://machai.samuel-roach.com/plugins/compressor"><img src="images/compressor.png" alt="Compressor by Machai"></a><br><b>Compressor by Machai</b> · 33</td>
 <td width="50%"><a href="https://machai.samuel-roach.com/plugins/sidechain"><img src="images/sidechain.png" alt="Sidechain by Machai"></a><br><b>Sidechain by Machai</b> · 34</td>
+</tr>
+<tr>
 <td width="50%"><a href="https://machai.samuel-roach.com/plugins/chorus"><img src="images/chorus.png" alt="Chorus by Machai"></a><br><b>Chorus by Machai</b> · 42</td>
-</tr>
-<tr>
 <td width="50%"><a href="https://machai.samuel-roach.com/plugins/phaser"><img src="images/phaser.png" alt="Phaser by Machai"></a><br><b>Phaser by Machai</b> · 43</td>
-<td width="50%"><a href="https://machai.samuel-roach.com/plugins/delay"><img src="images/delay.png" alt="Delay by Machai"></a><br><b>Delay by Machai</b> · 51</td>
 </tr>
 <tr>
+<td width="50%"><a href="https://machai.samuel-roach.com/plugins/flanger"><img src="images/flanger.png" alt="Flanger by Machai"></a><br><b>Flanger by Machai</b> · 44</td>
+<td width="50%"><a href="https://machai.samuel-roach.com/plugins/trance-gate"><img src="images/trance-gate.png" alt="Trance Gate by Machai"></a><br><b>Trance Gate by Machai</b> · 45</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://machai.samuel-roach.com/plugins/delay"><img src="images/delay.png" alt="Delay by Machai"></a><br><b>Delay by Machai</b> · 51</td>
 <td width="50%"><a href="https://machai.samuel-roach.com/plugins/reverb"><img src="images/reverb.png" alt="Reverb by Machai"></a><br><b>Reverb by Machai</b> · 52</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://machai.samuel-roach.com/plugins/limiter"><img src="images/limiter.png" alt="Limiter by Machai"></a><br><b>Limiter by Machai</b> · 61</td>
 </tr>
 </table>
 
