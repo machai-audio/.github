@@ -44,7 +44,7 @@ Tools that play, shape and pattern the notes an instrument plays.
 
 | № | Plugin | Colours | What it is | |
 |---|---|---|---|---|
-| 11 | **Arpeggiator by Machai**<br><sub>MIDI effect</sub> | <img src="colours/arpeggiator.svg" width="44" height="16" alt="#7bdff2 and #f2b5d4"><br><sub><code>#7bdff2</code> <code>#f2b5d4</code></sub> | An arpeggiator with the same interface as Machai: turn held chords into patterns, in time with your song. | Planned |
+| 11 | **Arpeggiator by Machai**<br><sub>MIDI effect</sub> | <img src="colours/arpeggiator.svg" width="44" height="16" alt="#7bdff2 and #f2b5d4"><br><sub><code>#7bdff2</code> <code>#f2b5d4</code></sub> | Turn held chords into patterns in time with your song, and see every note it plays: nine orders over up to four octaves, with steps that rest, repeat, tie and jump an octave. | [Coming soon](https://machai.samuel-roach.com/plugins/arpeggiator) |
 
 ### Pitch and time
 
@@ -114,26 +114,27 @@ Tools that do one plain job, like setting a level, anywhere on a channel.
 
 <table>
 <tr>
+<td width="50%"><a href="https://machai.samuel-roach.com/plugins/arpeggiator"><img src="images/arpeggiator.png" alt="Arpeggiator by Machai"></a><br><b>Arpeggiator by Machai</b> · 11</td>
 <td width="50%"><a href="https://machai.samuel-roach.com/plugins/gate"><img src="images/gate.png" alt="Gate by Machai"></a><br><b>Gate by Machai</b> · 31</td>
+</tr>
+<tr>
 <td width="50%"><a href="https://machai.samuel-roach.com/plugins/eq"><img src="images/eq.png" alt="EQ by Machai"></a><br><b>EQ by Machai</b> · 32</td>
-</tr>
-<tr>
 <td width="50%"><a href="https://machai.samuel-roach.com/plugins/compressor"><img src="images/compressor.png" alt="Compressor by Machai"></a><br><b>Compressor by Machai</b> · 33</td>
+</tr>
+<tr>
 <td width="50%"><a href="https://machai.samuel-roach.com/plugins/sidechain"><img src="images/sidechain.png" alt="Sidechain by Machai"></a><br><b>Sidechain by Machai</b> · 34</td>
-</tr>
-<tr>
 <td width="50%"><a href="https://machai.samuel-roach.com/plugins/chorus"><img src="images/chorus.png" alt="Chorus by Machai"></a><br><b>Chorus by Machai</b> · 42</td>
+</tr>
+<tr>
 <td width="50%"><a href="https://machai.samuel-roach.com/plugins/phaser"><img src="images/phaser.png" alt="Phaser by Machai"></a><br><b>Phaser by Machai</b> · 43</td>
-</tr>
-<tr>
 <td width="50%"><a href="https://machai.samuel-roach.com/plugins/flanger"><img src="images/flanger.png" alt="Flanger by Machai"></a><br><b>Flanger by Machai</b> · 44</td>
+</tr>
+<tr>
 <td width="50%"><a href="https://machai.samuel-roach.com/plugins/trance-gate"><img src="images/trance-gate.png" alt="Trance Gate by Machai"></a><br><b>Trance Gate by Machai</b> · 45</td>
-</tr>
-<tr>
 <td width="50%"><a href="https://machai.samuel-roach.com/plugins/delay"><img src="images/delay.png" alt="Delay by Machai"></a><br><b>Delay by Machai</b> · 51</td>
-<td width="50%"><a href="https://machai.samuel-roach.com/plugins/reverb"><img src="images/reverb.png" alt="Reverb by Machai"></a><br><b>Reverb by Machai</b> · 52</td>
 </tr>
 <tr>
+<td width="50%"><a href="https://machai.samuel-roach.com/plugins/reverb"><img src="images/reverb.png" alt="Reverb by Machai"></a><br><b>Reverb by Machai</b> · 52</td>
 <td width="50%"><a href="https://machai.samuel-roach.com/plugins/limiter"><img src="images/limiter.png" alt="Limiter by Machai"></a><br><b>Limiter by Machai</b> · 61</td>
 </tr>
 </table>
