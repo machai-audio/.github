@@ -8,7 +8,7 @@ Machai is a growing set of instruments and effects for Logic, Ableton and the re
 
 [Website](https://machai.samuel-roach.com) · [Plugins](https://machai.samuel-roach.com/plugins) · [Library](https://machai.samuel-roach.com/library) · [Themes](https://machai.samuel-roach.com/themes) · [FAQ](https://machai.samuel-roach.com/faq) · [Licence](https://machai.samuel-roach.com/licence)
 
-<a href="https://machai.samuel-roach.com/plugins/machai"><img src="images/machai.png" alt="Machai, the wavetable synth: three oscillators, a filter, envelopes, LFOs and effects on one screen"></a>
+<a href="https://machai.samuel-roach.com/plugins/synth"><img src="images/synth.png" alt="Synth by Machai, the wavetable synth: three oscillators, a filter, envelopes, LFOs and effects on one screen"></a>
 
 ## Free. Fast. Flexible. Choose 3.
 
@@ -24,7 +24,7 @@ Every Machai plugin shares the same calm greys and layout, then makes them its o
 
 ## The suite
 
-The synth is just Machai. Every other plugin is named like "Sidechain by Machai", and shows in your DAW under its plain name, Sidechain, made by Machai. The plugins are grouped into families, in the order a sound passes through them: instruments first, then the notes they play, then effects. Each family has ten numbers (01–09, 11–19 and so on), so a new plugin joins its family without renumbering the rest.
+Every plugin is named like "Sidechain by Machai", and shows in your DAW under its plain name, Sidechain, made by Machai. The name Machai on its own is kept for a DAW, 00, later on. The plugins are grouped into families, in the order a sound passes through them: instruments first, then the notes they play, then effects. Each family has ten numbers (01–09, 11–19 and so on), so a new plugin joins its family without renumbering the rest.
 
 Plugins marked *coming soon* are built and have their page; their first downloads are on the way. *Planned* ones are next.
 
@@ -34,9 +34,9 @@ Where a sound starts: synths, samplers and drum machines.
 
 | № | Plugin | Colours | What it is | |
 |---|---|---|---|---|
-| 01 | **Machai**<br><sub>Wavetable synth</sub> | <img src="colours/machai.svg" width="44" height="16" alt="#c6f05a and #62d2ff"><br><sub><code>#c6f05a</code> <code>#62d2ff</code></sub> | Three wavetable oscillators, a filter, three envelopes, four LFOs, a 16-slot mod matrix and nine effects, on one screen. | [Coming soon](https://machai.samuel-roach.com/plugins/machai) |
-| 02 | **Granular by Machai**<br><sub>Granular synth</sub> | <img src="colours/granular.svg" width="44" height="16" alt="#e86bff and #ffd166"><br><sub><code>#e86bff</code> <code>#ffd166</code></sub> | A granular synth with the same interface as Machai: play sounds back as clouds of tiny grains. | Planned |
-| 03 | **Drum Machine by Machai**<br><sub>Drum machine</sub> | <img src="colours/drum-machine.svg" width="44" height="16" alt="#ffd23f and #3a86ff"><br><sub><code>#ffd23f</code> <code>#3a86ff</code></sub> | A drum machine with the same interface as Machai: synthesised and sampled kits, and a step sequencer. | Planned |
+| 01 | **Synth by Machai**<br><sub>Wavetable synth</sub> | <img src="colours/synth.svg" width="44" height="16" alt="#c6f05a and #62d2ff"><br><sub><code>#c6f05a</code> <code>#62d2ff</code></sub> | Three wavetable oscillators, a filter, three envelopes, four LFOs, a 16-slot mod matrix and nine effects, on one screen. | [Coming soon](https://machai.samuel-roach.com/plugins/synth) |
+| 02 | **Granular by Machai**<br><sub>Granular synth</sub> | <img src="colours/granular.svg" width="44" height="16" alt="#e86bff and #ffd166"><br><sub><code>#e86bff</code> <code>#ffd166</code></sub> | A granular synth with the same interface as Synth: play sounds back as clouds of tiny grains. | Planned |
+| 03 | **Drum Machine by Machai**<br><sub>Drum machine</sub> | <img src="colours/drum-machine.svg" width="44" height="16" alt="#ffd23f and #3a86ff"><br><sub><code>#ffd23f</code> <code>#3a86ff</code></sub> | A drum machine with the same interface as Synth: synthesised and sampled kits, and a step sequencer. | Planned |
 
 ### MIDI
 
@@ -52,7 +52,7 @@ Getting the notes right: tuning, pitch shifting and changing timing.
 
 | № | Plugin | Colours | What it is | |
 |---|---|---|---|---|
-| 21 | **Tune by Machai**<br><sub>Pitch correction</sub> | <img src="colours/tune.svg" width="44" height="16" alt="#3ddc97 and #f7a8ff"><br><sub><code>#3ddc97</code> <code>#f7a8ff</code></sub> | Pitch correction for vocals with the same interface as Machai, from natural tuning to the hard, robotic effect. | Planned |
+| 21 | **Tune by Machai**<br><sub>Pitch correction</sub> | <img src="colours/tune.svg" width="44" height="16" alt="#3ddc97 and #f7a8ff"><br><sub><code>#3ddc97</code> <code>#f7a8ff</code></sub> | Pitch correction for vocals with the same interface as Synth, from natural tuning to the hard, robotic effect. | Planned |
 
 ### Cleaning up
 
@@ -71,11 +71,12 @@ Giving it character: saturation and the moving, swirling effects.
 
 | № | Plugin | Colours | What it is | |
 |---|---|---|---|---|
-| 41 | **Drive by Machai**<br><sub>Effect</sub> | <img src="colours/drive.svg" width="44" height="16" alt="#ff4b3e and #ffa62b"><br><sub><code>#ff4b3e</code> <code>#ffa62b</code></sub> | A drive and saturation effect with the same interface as Machai. | Planned |
+| 41 | **Drive by Machai**<br><sub>Effect</sub> | <img src="colours/drive.svg" width="44" height="16" alt="#ff4b3e and #ffa62b"><br><sub><code>#ff4b3e</code> <code>#ffa62b</code></sub> | A drive and saturation effect with the same interface as Synth. | Planned |
 | 42 | **Chorus by Machai**<br><sub>Effect</sub> | <img src="colours/chorus.svg" width="44" height="16" alt="#c39bff and #5ee6e0"><br><sub><code>#c39bff</code> <code>#5ee6e0</code></sub> | Two to six voices you place by dragging them across a stereo field, swept by an LFO free or in time with your song, in Classic, Ensemble and Dimension. | [Coming soon](https://machai.samuel-roach.com/plugins/chorus) |
 | 43 | **Phaser by Machai**<br><sub>Effect</sub> | <img src="colours/phaser.svg" width="44" height="16" alt="#ff6ac1 and #7a8cff"><br><sub><code>#ff6ac1</code> <code>#7a8cff</code></sub> | A phaser that shows its notches moving: 2 to 12 stages, feedback, stereo spread and an LFO free or in time with your song. | [Coming soon](https://machai.samuel-roach.com/plugins/phaser) |
 | 44 | **Flanger by Machai**<br><sub>Effect</sub> | <img src="colours/flanger.svg" width="44" height="16" alt="#8bd450 and #ff9e7a"><br><sub><code>#8bd450</code> <code>#ff9e7a</code></sub> | A flanger that shows its comb moving: feedback through a tone filter, a stereo spread, through zero, and an LFO free or in time with your song. | [Coming soon](https://machai.samuel-roach.com/plugins/flanger) |
 | 45 | **Trance Gate by Machai**<br><sub>Effect</sub> | <img src="colours/trance-gate.svg" width="44" height="16" alt="#ff2e97 and #3df5ff"><br><sub><code>#ff2e97</code> <code>#3df5ff</code></sub> | Chop a sound into stuttering, rhythmic patterns in time with your song: click steps open, drag their level, and repeat any step as a stutter that fades, pans and bends in pitch. | [Coming soon](https://machai.samuel-roach.com/plugins/trance-gate) |
+| 46 | **Vocoder by Machai**<br><sub>Effect</sub> | <img src="colours/vocoder.svg" width="44" height="16" alt="#ffb000 and #5df25d"><br><sub><code>#ffb000</code> <code>#5df25d</code></sub> | A vocoder with the same interface as Synth: play chords and a voice sings them, through its own synth or any sound on the sidechain. | Planned |
 
 ### Space
 
@@ -100,7 +101,7 @@ Seeing what you hear: spectrum, loudness and stereo. They change nothing, so the
 
 | № | Plugin | Colours | What it is | |
 |---|---|---|---|---|
-| 71 | **Analyzer by Machai**<br><sub>Analysis</sub> | <img src="colours/analyzer.svg" width="44" height="16" alt="#b8f2e6 and #5e60ce"><br><sub><code>#b8f2e6</code> <code>#5e60ce</code></sub> | An analyzer with the same interface as Machai: spectrum, loudness and stereo width, to check a sound or a mix. | Planned |
+| 71 | **Analyzer by Machai**<br><sub>Analysis</sub> | <img src="colours/analyzer.svg" width="44" height="16" alt="#b8f2e6 and #5e60ce"><br><sub><code>#b8f2e6</code> <code>#5e60ce</code></sub> | An analyzer with the same interface as Synth: spectrum, loudness and stereo width, to check a sound or a mix. | Planned |
 
 ### Utility
 
@@ -108,7 +109,8 @@ Tools that do one plain job, like setting a level, anywhere on a channel.
 
 | № | Plugin | Colours | What it is | |
 |---|---|---|---|---|
-| 81 | **Gain by Machai**<br><sub>Effect</sub> | <img src="colours/gain.svg" width="44" height="16" alt="#f2f2f2 and #8a8a8a"><br><sub><code>#f2f2f2</code> <code>#8a8a8a</code></sub> | A gain utility with the same interface as Machai. | Planned |
+| 81 | **Gain by Machai**<br><sub>Effect</sub> | <img src="colours/gain.svg" width="44" height="16" alt="#f2f2f2 and #8a8a8a"><br><sub><code>#f2f2f2</code> <code>#8a8a8a</code></sub> | A gain utility with the same interface as Synth. | Planned |
+| 82 | **Tuner by Machai**<br><sub>Utility</sub> | <img src="colours/tuner.svg" width="44" height="16" alt="#4ade80 and #f87171"><br><sub><code>#4ade80</code> <code>#f87171</code></sub> | A tuner you can read from across the room: the note big, how many cents off, and the strings left to tune, with a strobe for fine work and a mute to tune silently. | Planned |
 
 ## Screenshots
 
